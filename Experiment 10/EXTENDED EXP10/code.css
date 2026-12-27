@@ -1,0 +1,77 @@
+
+body {
+    margin: 0;
+    font-family: Arial;
+}
+
+/* Navbar */
+.navbar {
+    background-color: #222;
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px;
+}
+
+.logo {
+    color: white;
+}
+
+/* Navigation Links */
+.nav-links a {
+    color: white;
+    text-decoration: none;
+    margin: 10px;
+}
+
+/* Cart and Login */
+.buttons a {
+    color: white;
+    text-decoration: none;
+    margin: 8px;
+}
+
+/* Hide checkbox and hamburger */
+#menu {
+    display: none;
+}
+
+.hamburger {
+    display: none;
+    font-size: 25px;
+    cursor: pointer;
+}
+
+/* Mobile View */
+@media (max-width: 600px) {
+
+    .navbar {
+        flex-wrap: wrap;
+    }
+
+    .hamburger {
+        display: block;
+    }
+
+    .nav-links {
+        display: none;
+        width: 100%;
+        text-align: center;
+        background-color: #333;
+    }
+
+    .nav-links a {
+        display: block;
+        padding: 10px;
+    }
+
+    /* Show menu when checkbox is checked */
+    #menu:checked ~ .nav-links {
+        display: block;
+    }
+
+    .buttons {
+        margin-left: auto;
+    }
+}
